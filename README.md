@@ -8,6 +8,8 @@ Bring one to five mages on a journey through five painted worlds. Find your firs
 
 Choose the game archive for your computer. GitHub’s two automatic source archives only contain this page.
 
+**Already on 0.9.6 or later?** Choose **Restart to update** on the title screen when the download finishes. Everyone in a party should use the same version.
+
 **Upgrading from 0.9.5 or earlier?** Install the new version manually once. Version 0.9.5 can download it for you. When it’s ready, choose **Show file**. Quit the old game before extracting the archive.
 
 - **Mac · Apple silicon.** Unzip the game and move **Rimebound** to an **Applications** folder where you can write files. Launch it from there so Sparkle can install future updates.

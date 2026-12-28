@@ -4,12 +4,22 @@ Bring one to five mages on a journey through five painted worlds. Find your firs
 
 **[Download Rimebound](https://rimebound.web.app/#download)** · [Installation and updates](https://rimebound.web.app/#updates) · [Latest builds and checksums](https://github.com/MattLocke/Rimebound-Downloads/releases/latest)
 
-Choose the game archive for your computer. GitHub also lists two automatic source archives that only contain this page.
+## Install the game
 
-- **Mac** requires Apple silicon. Extract the Mac ZIP and open Rimebound. The app is locally signed and has no Apple notarization.
-- **Windows** requires 64-bit Windows 10 or 11. Extract the entire Windows ZIP and open Rimebound.exe beside Data. The application is unsigned.
-- **Linux** requires x86-64. Extract the Linux archive and run `./Rimebound` in the game folder. The native game supports Wayland and X11.
+Choose the game archive for your computer. GitHub’s two automatic source archives only contain this page.
 
-Use **Play together → Create room** and send the code privately. Friends on the same release can join using **Play together → Join room**.
+**Upgrading from 0.9.5 or earlier?** Install the new version manually once. Version 0.9.5 can download it for you. When it’s ready, choose **Show file**. Quit the old game before extracting the archive.
 
-Starting with version 0.9.5, the game checks for updates when you launch it. Open **Game updates** to manage automatic downloads. When the file is ready, choose **Show file**, quit the game and extract the new version. Your saves live outside the game folder.
+- **Mac · Apple silicon.** Unzip the game and move **Rimebound** to an **Applications** folder where you can write files. Launch it from there so Sparkle can install future updates.
+- **Windows · 64-bit Windows 10 or 11.** Right-click the ZIP and choose **Extract All**. Give the game its own writable folder on a local drive. Open `Rimebound.exe` beside the `Data` folder.
+- **Linux · x86-64.** Extract the entire archive into its own writable folder on a local drive. Run `./Rimebound` there with the `Data` folder beside it. The native game supports Wayland and X11.
+
+## Update from the title screen
+
+From 0.9.6 onward, Rimebound checks for updates at launch and downloads them by default. When a download is ready, choose **Restart to update** on the title screen. The game checks the signature before installing. On Mac, a prepared update also installs when you quit normally. Turn off automatic downloads under **Game updates**. Your saves live outside the game folder.
+
+Update signatures are separate from operating system checks. The Mac app is locally signed and lacks Apple notarization. The Windows app is unsigned. Follow security prompts and only open a copy you trust.
+
+## Play with friends
+
+Use the same game version on every computer. Open **Play together** and select **Room code** on Mac. Choose **Create room** and send the code privately. Friends can enter the code and choose **Join room**.

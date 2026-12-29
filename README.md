@@ -6,14 +6,15 @@ Bring one to five mages on a journey through five painted worlds. Find your firs
 
 ## Install the game
 
-Choose the game archive for your computer. GitHub’s two automatic source archives only contain this page.
+Choose your platform on the [download page](https://rimebound.web.app/#download). On GitHub, choose a game file under **Assets**. The automatic source archives only contain this page.
 
 **Already on 0.9.6 or later?** Choose **Restart to update** on the title screen when the download finishes. Everyone in a party should use the same version.
 
 **Upgrading from 0.9.5 or earlier?** Install the new version manually once. Version 0.9.5 can download it for you. When it’s ready, choose **Show file**. Quit the old game before extracting the archive.
 
 - **Mac · Apple silicon.** Unzip the game and move **Rimebound** to an **Applications** folder where you can write files. Launch it from there so Sparkle can install future updates.
-- **Windows · 64-bit Windows 10 or 11.** Right-click the ZIP and choose **Extract All**. Give the game its own writable folder on a local drive. Open `Rimebound.exe` beside the `Data` folder.
+- **Windows Setup · 64-bit Windows 10 or 11.** Open the Setup executable in Downloads. It installs Rimebound for your Windows account. Leave **Play Rimebound now** checked and choose **Finish**. Next time, open Rimebound from the Start menu.
+- **Windows portable ZIP.** For a separate copy, [download the portable ZIP](https://rimebound.web.app/#updates), right-click it and choose **Extract All**. Give the game its own writable folder on a local drive. Open `Rimebound.exe` beside the `Data` folder. Portable copies can update in place.
 - **Linux · x86-64.** Extract the entire archive into its own writable folder on a local drive. Run `./Rimebound` there with the `Data` folder beside it. The native game supports Wayland and X11.
 
 ## Update from the title screen
